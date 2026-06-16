@@ -130,7 +130,9 @@ Game simulasi & business management bertema batik untuk KMIPN 2026: mekanik craf
 
 > 🎭 Selain coding, saya aktif di dunia seni — pernah jadi **Music Artist** pemenang Best Game Music, dan saat ini berkecimpung di **Divisi Teater** sebagai staf & seniman.
 >
-> "Code is not just about making things work. It's about understanding how and why they work."
+> "Ngoding mungkin terlihat seperti ngetik huruf-huruf random di laptop. Berjam-jam. Berhari-hari. Bertahun-tahun. Aku habiskan hidupku pada hal yang banyak orang pikirkan itu sebuah keajaiban dalam satu aksi sederhana.
+>
+> Tetapi ketika aku dengan dirimu masuk ke dunia ini. Kamu akan sadar bahwa kita adalah pencipta paling dasar dari semua aspek dunia hari ini."
 
 ---
 
@@ -140,6 +142,7 @@ Game simulasi & business management bertema batik untuk KMIPN 2026: mekanik craf
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/achul-cos)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arulnasrullah2468@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6288270866376)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/achul.id)
 
 <div align="center">
 
